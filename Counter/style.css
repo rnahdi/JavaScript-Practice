@@ -1,0 +1,22 @@
+#countlabel{
+    display: block;
+    text-align: center;
+    font-size: 10em;
+}
+#allbtns{
+    text-align: center;
+
+}
+.btns{
+    color: hsl(210, 55%, 96%);
+    background-color: hsl(193, 73%, 51%);
+    font-size: 2em;
+    padding: 5PX 10PX;
+    margin: -1px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.25;
+}
+.btns:hover{
+    background-color: hsl(193, 79%, 37%);
+}
